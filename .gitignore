@@ -1,0 +1,15 @@
+*.o
+*.d
+*.lst
+*.map
+*.axf
+*.hex
+*.bin
+*.tmp
+Debug/
+Release/
+Objects/
+Listings/
+db/
+incremental_db/
+output_files/
